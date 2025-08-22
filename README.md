@@ -21,7 +21,7 @@ This is a beginner-level Python project that performs real-time face recognition
 You can install the requirements with:
 pip install opencv-python numpy
 
-##💡 What the App Does
+## 💡 What the App Does
 
 - Captures video from the webcam
 - Compares detected faces with pre-encoded known faces

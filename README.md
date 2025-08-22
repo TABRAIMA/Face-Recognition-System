@@ -1,4 +1,4 @@
-#👤 Face Recognition using OpenCV
+##👤 Face Recognition using OpenCV
 
 This is a beginner-level Python project that performs real-time face recognition using a pre-trained Dlib face encoding model and OpenCV for video capture.
 
